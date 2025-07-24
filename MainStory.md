@@ -26,3 +26,10 @@ _"Ahh yes, here it is. In the year 2424, the Quad had taken over the reign of th
 _"But, as they say, 'power corrupts', and the Quad was no exception to this rule. There was soon widespread rebellion in the land. At first, it seemed the Quad would manage to beat it down, but finally they were driven out of the capital, banished to a remote land."_
 
 _"However, the Quad swore to return one day, even more powerful, and it was prophesied that their spirits would live on and come back to seek revenge after two-hundred years."_
+
+## Act 1 - The Mystery of the Crimson Pearl
+The story begins when an uncle of one of the party members contracts them to get rid of a particularly troublesome tribe of frogmen who lives nearby. The party accepts the quest although Everix, a local druid, admonishes them for disturbing the local fauna and urges them to seek a peaceful resolution to the situation. 
+
+Once the Party has dealt with the frogmen tribe (either by careful diplomatic effort, or just plain brute force) they learn the reason the tribe had become so aggressive was due to a new chieftain, who apparently was pretty aggressive himself. When the party finds him, they discover a crimson orb - a pearl - in his stomach. Bewildered by it, they bring it back to town with them.
+
+The uncle informs the party that the reward for dealing with the frogmen can be collected at a nearby castle. The party asks Everix about the pearl, but since she can't identify it herself she defers the party to her friend the Witch in the Woods.

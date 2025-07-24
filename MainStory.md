@@ -34,6 +34,8 @@ She spends many months at the stronghold experimenting with all of the Quads old
 
 However, all the magical radiation emitted from the machines have attracted many creatures to the stronghold. Arabella finds that she can control the lesser creatures simply by having crimson orbs near them. The more intelligent beings, like frogmen, lizardmen and orcs are more difficult to handle and she must trick them into swallowing the orbs. Once in their bellies however, the power of the orbs compelling their carriers to so her every bidding. 
 
+Arabella, who was scorned by society and outcast by the lord can now form her evil plan. She will use her newfound power to fabricate a threat. She will take advantage of the prophecy of the return of the quad and make it appear as if it is being fulfilled. Meanwhile, she will disguise herself and insert herself as a valuable advisor at the lords court and do what the Quad never could. Get the lord to ingest a crimson orb. In this way, she would take over the kingdom and get her revenge.
+
 ## Gameplay
 ### Act 1 - The Mystery of the Crimson Pearl
 The story begins when an uncle of one of the party members contracts them to get rid of a particularly troublesome tribe of frogmen who lives nearby. The party accepts the quest although Everix, a local druid, admonishes them for disturbing the local fauna and urges them to seek a peaceful resolution to the situation. 

@@ -26,6 +26,14 @@ _"But, as they say, 'power corrupts', and the Quad was no exception to this rule
 
 _"However, the Quad swore to return one day, even more powerful, and it was prophesied that their spirits would live on and come back to seek revenge after two-hundred years."_
 
+What the party doesn't know is the following: 
+
+About a year prior to the events below an explorer named Arabella finds the ancient stronghold, figures out how to get in and begins to explore it. The Quad sorcerers have long since perished, but much of their magical equipment and books are still there. Arabella is familiar with the story about the Quad and being a somewhat skilled sorceress she manages to get some of the magical machinery running again.
+
+She spends many months at the stronghold experimenting with all of the Quads old stuff. Her goal is to recreate the legendary crimson orb which was instrumental to the Quads rise to power. She struggles and manages to create many different pearls with different qualities. Finally a crimson one is produced.
+
+However, all the magical radiation emitted from the machines have attracted many creatures to the stronghold. Arabella finds that she can control the lesser creatures simply by having crimson orbs near them. The more intelligent beings, like frogmen, lizardmen and orcs are more difficult to handle and she must trick them into swallowing the orbs. Once in their bellies however, the power of the orbs compelling their carriers to so her every bidding. 
+
 ## Gameplay
 ### Act 1 - The Mystery of the Crimson Pearl
 The story begins when an uncle of one of the party members contracts them to get rid of a particularly troublesome tribe of frogmen who lives nearby. The party accepts the quest although Everix, a local druid, admonishes them for disturbing the local fauna and urges them to seek a peaceful resolution to the situation. 

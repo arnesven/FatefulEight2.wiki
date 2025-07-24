@@ -45,4 +45,4 @@ After completing a task for the witch she reveals the first part of the backgrou
 
 Once the party has collected their reward for dealing with the frogmen, and helped the lord find his agent, Card Sanchez, the party can finally confer with the lord about the crimson pearl. To find out more, the lord charges the party with investigating further in the royal library in a nearby town, together with an archivist named Willis Johanssen.
 
-Once the party has helped Willis with her little mechanical uprising, she reveals the second half of the background above.
+Once the party has helped Willis with her little mechanical uprising, she reveals the second half of the background above. The party then returns to the castle and lord to fins him or her busied by an invasion of orcish forces.

@@ -37,6 +37,7 @@ The uncle informs the party that the reward for dealing with the frogmen can be 
 After completing a task for the witch she reveals the first part of the background mentioned above. She advises the party to inform the local authorities about their discovery (I.e. the lord in the castle of the current kingdom). The main story can thus have four different "spawn" locations:
 
 |       | Kingdom | Lord |
+|-------|---------|------|
 | North | Bogdown | King Burod|
 
 Once the party has collected their reward for dealing with the frogmen, and helped the lord find his agent, Card Sanchez, the party can finally confer with the lord about the crimson pearl. To find out more, the lord 

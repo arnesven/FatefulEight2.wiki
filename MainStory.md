@@ -1,6 +1,6 @@
-# Background
-## Witch of the Woods
-Upon completing the task for the witch in the woods, she tells the backstory of the Quad and thr Crimson Pearls.
+# The Main Story Explained
+## Background
+Upon completing the task for the witch in the woods, she tells the backstory of the Quad and thr Crimson Pearls:
 
 _"A long time ago there was an evil king who ruled over all this land. He was hated by all his subjects, except for his vassals which were loyal to him"._
 
@@ -18,7 +18,6 @@ _"Afterward, the Quad stepped forward as the liberators of the land. But when it
                 
 _"Well, they didn't without a fight. There was much internal turmoil in the land. But finally the Quad were chased off and they retreated to a faraway land, never to be seen again."_
 
-## Willis' Library
 Once the party helps Willis disarm her runaway robots and cleans the library she can give them some more information about what happened to the Quad.
 
 _"Ahh yes, here it is. In the year 2424, the Quad had taken over the reign of this kingdom and ruled supreme and unchallenged."_
@@ -27,9 +26,17 @@ _"But, as they say, 'power corrupts', and the Quad was no exception to this rule
 
 _"However, the Quad swore to return one day, even more powerful, and it was prophesied that their spirits would live on and come back to seek revenge after two-hundred years."_
 
-## Act 1 - The Mystery of the Crimson Pearl
+## Gameplay
+### Act 1 - The Mystery of the Crimson Pearl
 The story begins when an uncle of one of the party members contracts them to get rid of a particularly troublesome tribe of frogmen who lives nearby. The party accepts the quest although Everix, a local druid, admonishes them for disturbing the local fauna and urges them to seek a peaceful resolution to the situation. 
 
 Once the Party has dealt with the frogmen tribe (either by careful diplomatic effort, or just plain brute force) they learn the reason the tribe had become so aggressive was due to a new chieftain, who apparently was pretty aggressive himself. When the party finds him, they discover a crimson orb - a pearl - in his stomach. Bewildered by it, they bring it back to town with them.
 
 The uncle informs the party that the reward for dealing with the frogmen can be collected at a nearby castle. The party asks Everix about the pearl, but since she can't identify it herself she defers the party to her friend the Witch in the Woods.
+
+After completing a task for the witch she reveals the first part of the background mentioned above. She advises the party to inform the local authorities about their discovery (I.e. the lord in the castle of the current kingdom). The main story can thus have four different "spawn" locations:
+
+|       | Kingdom | Lord |
+| North | Bogdown | King Burod|
+
+Once the party has collected their reward for dealing with the frogmen, and helped the lord find his agent, Card Sanchez, the party can finally confer with the lord about the crimson pearl. To find out more, the lord 

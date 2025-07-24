@@ -1,5 +1,6 @@
 # Background
-Upon completing the task for the witch in the woods:
+## Witch of the Woods
+Upon completing the task for the witch in the woods, she tells the backstory of the Quad and thr Crimson Pearls.
 
 _"A long time ago there was an evil king who ruled over all this land. He was hated by all his subjects, except for his vassals which were loyal to him"._
 
@@ -16,3 +17,12 @@ _"The sorcerers manage to take control of several of the vassals, and then, usin
 _"Afterward, the Quad stepped forward as the liberators of the land. But when it was time for them to give up their power..."_
                 
 _"Well, they didn't without a fight. There was much internal turmoil in the land. But finally the Quad were chased off and they retreated to a faraway land, never to be seen again."_
+
+## Willis' Library
+Once the party helps Willis disarm her runaway robots and cleans the library she can give them some more information about what happened to the Quad.
+
+_"Ahh yes, here it is. In the year 2424, the Quad had taken over the reign of this kingdom and ruled supreme and unchallenged."_
+
+_"But, as they say, 'power corrupts', and the Quad was no exception to this rule. There was soon widespread rebellion in the land. At first, it seemed the Quad would manage to beat it down, but finally they were driven out of the capital, banished to a remote land."_
+
+_"However, the Quad swore to return one day, even more powerful, and it was prophesied that their spirits would live on and come back to seek revenge after two-hundred years."_

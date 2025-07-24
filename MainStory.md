@@ -49,4 +49,11 @@ Once the party has helped Willis with her little mechanical uprising, she reveal
 
 The party travels to the war camp and infiltrate it (or laughters the whole camp). There they discover incriminating evidence that the orcs are being manipulated by the Quad, or whoever is behind the crimson Pearls. Evidence that leads to the ancient stronghold, a place found on an old map found in Willis' Library. 
 
-But by the time the party returns to the castle the orcish raids have gotten so out of hand that the lord cannot spare any manpower on an expedition to the ancient stronghold. Once again, the party must venture forth on its own. The lord however does gift the party with a large sum of gold and tells them they should visit a Dwarven tinkered who has been working on a special project.
+But by the time the party returns to the castle the orcish raids have gotten so out of hand that the lord cannot spare any manpower on an expedition to the ancient stronghold. Once again, the party must venture forth on its own. The lord however does gift the party with a large sum of gold and tells them they should visit Xelbi, a Dwarven tinkered who has been working on a special project.
+
+At Xelbi's workshop, the Dwarf tries to sell a communications device to the party, but the party is not interested. Instead the party can obtain the Zeppelin, a very effective means of transportation. However, the party may skip meeting Xelbi at all and just head straight for the ancient stronghold.
+
+The ancient stronghold is full of ancient magical machinery and monsters who have all been crazed by the magical power of the Crimson Pearls. When the party cracks the code needed to activate the elevator to the top floor they can finally confront what they perceive as "the Spirit of the Quad" and its many thralls. After defeating all these enemies the party has the option of stepping through a magical port which takes them back to the location of the Orcish War camp. If the party doesn't use the portal, they will have to travel the whole way back to the castle, but that may not be so bad if they have the Zeppelin. 
+
+### Act 2 - From Heros to Fugitives
+Expecting to receive titles, treasure troves and standing ovations, the party instead finds themselves in an argument with the lord when they finally return to the castle. Shocked and confused, they are tossed in a dungeon cell, accused of being "traitor" plotting the lords demise.

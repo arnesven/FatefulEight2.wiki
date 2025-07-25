@@ -96,3 +96,12 @@ To gain the support of the Vikings the party must travel to the Viking Village, 
 Loki claims thay support from his tribe can only be gained if the party proves themselves as "Trus Vikings". Although this is true, Loki (being a big trickster and illusionist) besets them with three fake tasks, which are pretty much impossible to succeed in. However, as long as the party performs decently and doesn't give up he finally reveals the true test, which is to participate in a viking raid on the Sixth Order monastery on the Isle of Faith. If the party joins Loki in his raid he then pledges his loyalty afterwards. 
 
 Alternatively the party can travel to the Isle of Faith and warn the monks about the upcoming raid. In this case the party must gather enough equipment to arm the monks, and then train them to prepare them for the coming battle. After defending the monastery against the marauding Vikings the Sixth Order monks promises their support against the renegade kingdom.
+
+### Honorable Warriors
+To gain the support of the Honorable Warriors, a clan with an ancient Warrior culture, residing far to the east, the party must travel their. The people there are rather suspicious of outsiders, and their leader Shingen, won't even grant them an audience. The party instead talks to Miko the elder who tells them to gain the people's trust by performing tasks around town.
+
+When the party finally is let in to see Shingen he insists on them bringing him a gift, a sword, to seal the deal - that being their custom. Shingen won't be pleased with any old blade however, it must be from a special sword smith in the mountains and be exactly the kind he likes, otherwise he rejects it.
+
+When the party presents him with an adequate blade he accepts to form an alliance with them and invites them to a night at a theater. But the show is interrupted by orcish ninjas, which even further underscores the importance of resolving the upheaval which is affecting this part of the world. 
+
+### Pirates

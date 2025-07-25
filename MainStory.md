@@ -110,4 +110,15 @@ TBD
 ### Pirates
 To gain the support of the pirates the party must venture to the pirate haven in the western archipelago. The pirate haven has a special bar called "The Sunken Worlds", where only Pirates may enter. Anybody else is kept out by the bouncer. The bouncer can easily be fooled, and as long as each party member wears at least one pirate item they are let into the bar.
 
-Inside the bar the party meets with a notorious pirate captain called Captain Blackbone. Backbone agrees to help the party as the orcish raiders have taken to the sea and is starting to annoy and disturb her business. Before agreeing she wants help unmasking a suspected mutineer in her crew.
+Inside the bar the party meets with a notorious pirate captain called Captain Blackbone. Blackbone agrees to help the party as the orcish raiders have taken to the sea and is starting to annoy and disturb her business. Before agreeing she wants help unmasking a suspected mutineer in her crew.
+
+With a little investigation and clever deduction the party roots out the mutineer and Blackbone pledges her fealty to the party against the lord.
+
+### Assault on the Castle
+The party then travels to the rendezvous point where the two neighboring kingdoms have sent their expedition forces. Chieftain Loki/Shingen/TBD/Blackbone also shows up and promises to harass the kingdom from the North/East/South/West.
+
+The party is also surprised to see the Witch of the Wood and Everix show up at the rendezvous just as the party is about to lead the assault. They convince the party to attempt to covertly enter the castle while the rest of the troops assail it so to possibly catch the lord and the mysterious advisor off guard. 
+
+Everix also teaches the party a spell which can make a person vomit, which may be useful for getting somebody to snap out of mind control caused by a crimson pearl in their stomach.
+
+The party then gets into the castle through the sewers from which they so recently fled. When they get to the dungeons they find the lords top general, marshal and captain chained to a wall. When rescued, these three can tell the party more about Arabella.

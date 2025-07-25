@@ -86,7 +86,14 @@ Gaining the support of the remote people depends on the spawn location.
 
 | Spawn | Remote People |
 |-------|---------------|
-| North | Vikings       |
+| North | Vikings / Sixth Order      |
 | East  | Honorable Warriors |
 | South | Jungle Tribe |
 | West  | Pirates |
+
+### Vikings / Sixth Order
+To gain the support of the Vikings the party must travel to the Viking Village, where they find the Vikings to be very hostile toward them. When the party has calmed the Vikings down a bit they can approach the Chieftain Loki.
+
+Loki claims thay support from his tribe can only be gained if the party proves themselves as "Trus Vikings". Although this is true, Loki (being a big trickster and illusionist) besets them with three fake tasks, which are pretty much impossible to succeed in. However, as long as the party performs decently and doesn't give up he finally reveals the true test, which is to participate in a viking raid on the Sixth Order monastery on the Isle of Faith. If the party joins Loki in his raid he then pledges his loyalty afterwards. 
+
+Alternatively the party can travel to the Isle of Faith and warn the monks about the upcoming raid. In this case the party must gather enough equipment to arm the monks, and then train them to prepare them for the coming battle. After defending the monastery against the marauding Vikings the Sixth Order monks promises their support against the renegade kingdom.

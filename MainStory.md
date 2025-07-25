@@ -66,4 +66,6 @@ At Xelbi's workshop, the Dwarf tries to sell a communications device to the part
 The ancient stronghold is full of ancient magical machinery and monsters who have all been crazed by the magical power of the Crimson Pearls. When the party cracks the code needed to activate the elevator to the top floor they can finally confront what they perceive as "the Spirit of the Quad" and its many thralls. After defeating all these enemies the party has the option of stepping through a magical port which takes them back to the location of the Orcish War camp. If the party doesn't use the portal, they will have to travel the whole way back to the castle, but that may not be so bad if they have the Zeppelin. 
 
 ### Act 2 - From Heroes to Fugitives
-Expecting to receive titles, treasure troves and standing ovations, the party instead finds themselves in an argument with the lord when they finally return to the castle. Shocked and confused, they are tossed in a dungeon cell, accused of being "traitor" plotting the lords demise.
+Expecting to receive titles, treasure troves and standing ovations, the party instead finds themselves in an argument with the lord when they finally return to the castle. Shocked and confused, they are tossed in a dungeon cell, accused of being "traitors" plotting the lords demise.
+
+As the party plans their escape from the castle prison, another prisoner is tossed into their cell.

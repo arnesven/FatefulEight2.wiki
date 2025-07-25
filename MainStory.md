@@ -80,11 +80,13 @@ The party breaks out the dungeons and on their way out they find Everix in one o
 
 The party are now personas non grata in this kingdom and must find a safe haven to rest and figure out their next move. Everix suggests they go visit the Witch in the Woods again. The party, Everix and the Witch of the Woods come up with a plan to counter the renegade kingdom: They will gain the support of the neighboring kingdoms to muster an army to assault the castle. The party will also have to travel to the remote region and gain the support the people who live there.
 
+To gain the support of the neighboring kingdoms the party travels to those castles and their lords. One of them needs help against invading orcish forces, the other needs help against the renegade kingdom's forces. After the party enlists in their respective armies and pushes back the invaders the neighboring kingdoms agree to support the party in their conquest in overthrowing the lord.
+
+Gaining the support of the remote people depends on the spawn location.
+
 | Spawn | Remote People |
 |-------|---------------|
 | North | Vikings       |
 | East  | Honorable Warriors |
 | South | Jungle Tribe |
 | West  | Pirates |
-
-To gain the support of the neighboring kingdoms the party travels to those castles and their lords. One of them needs help against invading orcish forces, the other needs help against the renegade kingdom's forces.

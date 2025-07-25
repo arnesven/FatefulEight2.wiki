@@ -68,4 +68,10 @@ The ancient stronghold is full of ancient magical machinery and monsters who hav
 ### Act 2 - From Heroes to Fugitives
 Expecting to receive titles, treasure troves and standing ovations, the party instead finds themselves in an argument with the lord when they finally return to the castle. Shocked and confused, they are tossed in a dungeon cell, accused of being "traitors" plotting the lords demise.
 
-As the party plans their escape from the castle prison, another prisoner is tossed into their cell.
+As the party plans their escape from the castle prison, another prisoner is tossed into their cell. Damal, an advisor to the lord. He's in bad shape but he explains that strange things has been happening at the castle.
+
+_"Now that you mention it, we had an envoy arrive a few weeks past. She came bearing many pretty and curious gifts but was not very specific about who they were from. All she would say was 'a great and generous lord'. I remember thinking it odd at the time, but I quickly put it out of my mind, I had many other duties to attend to."_
+
+_"She was fair, dark, tall. Now that I think about it I think I've seen her several times at the castle since then."_
+
+Damal then dies, and the party vows to avenge him and to track down this strange outlander once they get out of jail.

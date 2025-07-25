@@ -36,8 +36,7 @@ However, all the magical radiation emitted from the machines have attracted many
 
 Arabella, who was scorned by society and outcast by the lord for practicing sorcery and necromancy can now form her evil plan. She will use her newfound power to fabricate a threat. She will take advantage of the prophecy of the return of the quad and make it appear as if it is being fulfilled. Meanwhile, she will disguise herself and insert herself as a valuable advisor at the lords court and do what the Quad never could. Get the lord to ingest a crimson orb. In this way, she would take over the kingdom and get her revenge.
 
-## Gameplay
-### Act 1 - The Mystery of the Crimson Pearl
+## Act 1 - The Mystery of the Crimson Pearl
 The story begins when an uncle of one of the party members contracts them to get rid of a particularly troublesome tribe of frogmen who lives nearby. The party accepts the quest although Everix, a local druid, admonishes them to disturb the local fauna and urges them to seek a peaceful resolution to the situation. 
 
 Once the Party has dealt with the frogmen tribe (either by careful diplomatic effort, or just plain brute force) they learn the reason the tribe had become so aggressive was due to a new chieftain, who apparently was pretty aggressive himself. When the party finds him, they discover a crimson orb - a pearl - in his stomach. Bewildered by it, they bring it back to town with them.
@@ -65,7 +64,7 @@ At Xelbi's workshop, the Dwarf tries to sell a communications device to the part
 
 The ancient stronghold is full of ancient magical machinery and monsters who have all been crazed by the magical power of the Crimson Pearls. When the party cracks the code needed to activate the elevator to the top floor they can finally confront what they perceive as "the Spirit of the Quad" and its many thralls. After defeating all these enemies the party has the option of stepping through a magical port which takes them back to the location of the Orcish War camp. If the party doesn't use the portal, they will have to travel the whole way back to the castle, but that may not be so bad if they have the Zeppelin. 
 
-### Act 2 - From Heroes to Fugitives
+## Act 2 - From Heroes to Fugitives
 Expecting to receive titles, treasure troves and standing ovations, the party instead finds themselves in an argument with the lord when they finally return to the castle. Shocked and confused, they are tossed in a dungeon cell, accused of being "traitors" plotting the lords demise.
 
 As the party plans their escape from the castle prison, another prisoner is tossed into their cell. Damal, an advisor to the lord. He's in bad shape but he explains that strange things has been happening at the castle.

@@ -144,3 +144,17 @@ _"Mari, my advisor has been controlling me! My actions were not my own. I could 
 The party reasons that it's more likely somebody with the knowledge and equipment of the Quad and masquerading as one of them. The "Spirit of the Quad" They encountered at the ancient stronghold seemed more like an elaborate hoax than an actual specter.
 
 _"Controlling me was not enough for her. She has been building a machine, I think it's some kind of improved version of the Crimson orb magic. She believes she will be able to controll everybody in the world once it is finished. You must hurry to stop her!"_
+
+The party rushes to the castle's workshop where indeed a very large machine is already humming with magical energy.
+
+_"The game is up Arabella! We're on to your scheme. Give yourself up now and face justice for the crimes you've committed against this kingdom!"_
+
+_"Oh it's you! I thought perhaps I hadn't seen thr last of you when you went of to the stronghold. Well did you like it? I'm sure it was glorious in the days of the Quad with all those machines but I feel like I added my personal touch with my little puppets. I guess you just weren't satisfied after you offer my little impression of the Quad. Instead you had to come back here and gloat."_
+
+_"I must admit I am a little impressed you were able to escape from your dungeon cell and then from the clutches of the lord's, or perhaps more accurate my, soldiers. Now you are apparently leading a little assault on this castle! But it makes no difference now, you are out of time! As soon as I put in this Crimson Pearl into this machine, a masterpiece of my magical excellence, its power will extend into every mind of every person in the kingdom, and the kingdoms beyond."_
+
+Arabella drops the pearl into the machine, but the party stops it by Shooting an arrow/Telekinesis/Disintegrating it/ catching it in mid-air. Aggravated by this counter action Arabella shouts she will get another crimson pearl and casts an invisibility spell. Now the party must quickly destroy the machine before she can fetch it.
+
+They start banging away at the machine which starts rattling noisily and emitting strange beams of light. When Arabella reappears ready to drop another pearl in a part of the machine explodes and hurls her across the room. The machine then starts shining with a blinding light and engulfs the party in a strange haze of shimmering hues which dazzle then until they pass out.
+
+## Act 3 - The Past

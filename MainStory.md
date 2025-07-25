@@ -133,6 +133,8 @@ _"A day or two after you left for the Ancient stronghold something happened to o
 
 _"We thought that perhaps she had left, to return to her own kingdom, but then I saw her in one of the workshops building some strange machine. When we confronted our lord about it, he threw us in here. We've been stuck here for two days."_
 
-Thr party frees the three prisoners and tasks them with treating with the forces of the neighboring kingdoms while they themselves try to locate the lord, Arabella and the mysterious machine she is building. 
+The party frees the three prisoners and tasks them with treating with the forces of the neighboring kingdoms while they themselves try to locate the lord, Arabella and the mysterious machine she is building. 
 
 If the party did not previously meet with Xelbi they find his communications device in an "evidence box" in the dungeon. Xelbi was imprisoned by Arabella but managed to escape back to his workshop.
+
+The party ascends to the throne room where they find the lord and his new guard; six elite battle mages. In order to save the lord and find the location of Arabella the party must cast the vomiting spell on him three times, without killing him, while the battle mages mercilessly cast powerful spells at the them. If they succeed however, he throws up the crimson pearl in his stomach and subsequently orders the battle mages to stop their barrage.

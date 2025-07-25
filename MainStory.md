@@ -76,4 +76,15 @@ _"She was fair, dark, tall. Now that I think about it I think I've seen her seve
 
 Damal then dies, and the party vows to avenge him and to track down this strange outlander once they get out of jail.
 
-The party breaks out the dungeons and on their way out they find Everix in one of the cells. She's unconscious and the party decides to carry her with her as they escape the castle through the sewers. Safely outside they manage to wake Everix.
+The party breaks out the dungeons and on their way out they find Everix in one of the cells. She's unconscious and the party decides to carry her with her as they escape the castle through the sewers. Safely outside they manage to wake Everix. She explains the lord's men came to her village asking questions about the party and the crimson pearl about a week ago. Some of them were rounded up and thrown in the dungeon at the castle.
+
+The party are now personas non grata in this kingdom and must find a safe haven to rest and figure out their next move. Everix suggests they go visit the Witch in the Woods again. The party, Everix and the Witch of the Woods come up with a plan to counter the renegade kingdom: They will gain the support of the neighboring kingdoms to muster an army to assault the castle. The party will also have to travel to the remote region and gain the support the people who live there.
+
+| Spawn | Remote People |
+|-------|---------------|
+| North | Vikings       |
+| East  | Honorable Warriors |
+| South | Jungle Tribe |
+| West  | Pirates |
+
+To gain the support of the neighboring kingdoms the party travels to those castles and their lords.

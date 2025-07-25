@@ -131,10 +131,16 @@ _"By the time the orcidh raid started getting out of hand, she was by far our lo
 
 _"A day or two after you left for the Ancient stronghold something happened to our lord. His mood and manner changed completely. Suddenly he started jailing his most loyal subjects. We were shocked shen we learned wbat had happened to you and we were convinced he was being manipulated by Arabella. But she was no longer anywhere near him."_
 
-_"We thought that perhaps she had left, to return to her own kingdom, but then I saw her in one of the workshops building some strange machine. When we confronted our lord about it, he threw us in here. We've been stuck here for two days."_
+_"We thought that perhaps she had left, to return to her own kingdom, but then I saw her in one of the workshops building some strange machine. That's when I recognized her as Arabella! When we confronted our lord about it, he threw us in here. We've been stuck here for two days."_
 
 The party frees the three prisoners and tasks them with treating with the forces of the neighboring kingdoms while they themselves try to locate the lord, Arabella and the mysterious machine she is building. 
 
 If the party did not previously meet with Xelbi they find his communications device in an "evidence box" in the dungeon. Xelbi was imprisoned by Arabella but managed to escape back to his workshop.
 
-The party ascends to the throne room where they find the lord and his new guard; six elite battle mages. In order to save the lord and find the location of Arabella the party must cast the vomiting spell on him three times, without killing him, while the battle mages mercilessly cast powerful spells at the them. If they succeed however, he throws up the crimson pearl in his stomach and subsequently orders the battle mages to stop their barrage.
+The party ascends to the throne room where they find the lord and his new guard; six elite battle mages. In order to save the lord and find the location of Arabella the party must cast the vomiting spell on him three times, without killing him, while the battle mages mercilessly cast powerful spells at the them. If they succeed however, he throws up the crimson pearl in his stomach and subsequently orders the battle mages to stop their barrage. The lord then explains what happened.
+
+_"Mari, my advisor has been controlling me! My actions were not my own. I could hear my voice talking and my body moving, but it was not me doing it, it was her. It started after we shared a sweet pie together. She must have put one of those crimson Pearls in it. Could she be one of the Quad?"_
+
+The party reasons that it's more likely somebody with the knowledge and equipment of the Quad and masquerading as one of them. The "Spirit of the Quad" They encountered at the ancient stronghold seemed more like an elaborate hoax than an actual specter.
+
+_"Controlling me was not enough for her. She has been building a machine, I think it's some kind of improved version of the Crimson orb magic. She believes she will be able to controll everybody in the world once it is finished. You must hurry to stop her!"_

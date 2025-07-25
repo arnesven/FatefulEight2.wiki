@@ -30,15 +30,15 @@ What the party doesn't know is the following:
 
 About a year prior to the events below an explorer named Arabella finds the ancient stronghold, figures out how to get in and begins to explore it. The Quad sorcerers have long since perished, but much of their magical equipment and books are still there. Arabella is familiar with the story about the Quad and being a somewhat skilled sorceress she manages to get some of the magical machinery running again.
 
-She spends many months at the stronghold experimenting with all of the Quads old stuff. Her goal is to recreate the legendary crimson orb which was instrumental to the Quads rise to power. She struggles and manages to create many different pearls with different qualities. Finally a crimson one is produced.
+She spends many months at the stronghold experimenting with all of the Quad's old stuff. Her goal is to recreate the legendary crimson orb which was instrumental to the Quads rise to power. She struggles and manages to create many different pearls with different qualities. Finally a crimson one is produced.
 
-However, all the magical radiation emitted from the machines have attracted many creatures to the stronghold. Arabella finds that she can control the lesser creatures simply by having crimson orbs near them. The more intelligent beings, like frogmen, lizardmen and orcs are more difficult to handle and she must trick them into swallowing the orbs. Once in their bellies however, the power of the orbs compelling their carriers to so her every bidding. 
+However, all the magical radiation emitted from the machines have attracted many creatures to the stronghold. Arabella finds that she can control the lesser creatures simply by having crimson orbs near them. The more intelligent beings, like frogmen, lizardmen and orcs are more difficult to handle and she must trick them into swallowing the orbs. Once in their bellies however, the power of the orbs compelling their carriers to do her every bidding. 
 
-Arabella, who was scorned by society and outcast by the lord can now form her evil plan. She will use her newfound power to fabricate a threat. She will take advantage of the prophecy of the return of the quad and make it appear as if it is being fulfilled. Meanwhile, she will disguise herself and insert herself as a valuable advisor at the lords court and do what the Quad never could. Get the lord to ingest a crimson orb. In this way, she would take over the kingdom and get her revenge.
+Arabella, who was scorned by society and outcast by the lord for practicing sorcery and necromancy can now form her evil plan. She will use her newfound power to fabricate a threat. She will take advantage of the prophecy of the return of the quad and make it appear as if it is being fulfilled. Meanwhile, she will disguise herself and insert herself as a valuable advisor at the lords court and do what the Quad never could. Get the lord to ingest a crimson orb. In this way, she would take over the kingdom and get her revenge.
 
 ## Gameplay
 ### Act 1 - The Mystery of the Crimson Pearl
-The story begins when an uncle of one of the party members contracts them to get rid of a particularly troublesome tribe of frogmen who lives nearby. The party accepts the quest although Everix, a local druid, admonishes them for disturbing the local fauna and urges them to seek a peaceful resolution to the situation. 
+The story begins when an uncle of one of the party members contracts them to get rid of a particularly troublesome tribe of frogmen who lives nearby. The party accepts the quest although Everix, a local druid, admonishes them to disturb the local fauna and urges them to seek a peaceful resolution to the situation. 
 
 Once the Party has dealt with the frogmen tribe (either by careful diplomatic effort, or just plain brute force) they learn the reason the tribe had become so aggressive was due to a new chieftain, who apparently was pretty aggressive himself. When the party finds him, they discover a crimson orb - a pearl - in his stomach. Bewildered by it, they bring it back to town with them.
 
@@ -53,7 +53,7 @@ After completing a task for the witch she reveals the first part of the backgrou
 | South | Ardh    | Count Aldeck |
 | West  | Sunblaze | Prince Elozi |
 
-Once the party has collected their reward for dealing with the frogmen, and helped the lord find his agent, Card Sanchez, the party can finally confer with the lord about the crimson pearl. To find out more, the lord charges the party with investigating further in the royal library in a nearby town, together with an archivist named Willis Johanssen.
+Once the party has collected their reward for dealing with the frogmen, and helped the lord find his agent, Caid Sanchez, the party can finally confer with the lord about the crimson pearl. To find out more, the lord charges the party with investigating further in the royal library in a nearby town, together with an archivist named Willis Johanssen.
 
 Once the party has helped Willis with her little mechanical uprising, she reveals the second half of the background above. The party does the math and figures the prophesy of the return of the quad is coming true. The party then promptly returns to the castle and lord to find him or her busied by an reports of orcish raids. The lord and advisers believe the raids may be connected to the return of the Quad and in any case are eager to task the Party with a recon mission to the location of an  orcish war camp.
 

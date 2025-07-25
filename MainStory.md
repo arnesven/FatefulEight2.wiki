@@ -87,4 +87,4 @@ The party are now personas non grata in this kingdom and must find a safe haven 
 | South | Jungle Tribe |
 | West  | Pirates |
 
-To gain the support of the neighboring kingdoms the party travels to those castles and their lords.
+To gain the support of the neighboring kingdoms the party travels to those castles and their lords. One of them needs help against invading orcish forces, the other needs help against the renegade kingdom's forces.

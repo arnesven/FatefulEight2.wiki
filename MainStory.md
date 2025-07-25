@@ -110,4 +110,4 @@ TBD
 ### Pirates
 To gain the support of the pirates the party must venture to the pirate haven in the western archipelago. The pirate haven has a special bar called "The Sunken Worlds", where only Pirates may enter. Anybody else is kept out by the bouncer. The bouncer can easily be fooled, and as long as each party member wears at least one pirate item they are let into the bar.
 
-Inside the bar the party meets with a notorious pirate captain called Captain Blackbone.
+Inside the bar the party meets with a notorious pirate captain called Captain Blackbone. Backbone agrees to help the party as the orcish raiders have taken to the sea and is starting to annoy and disturb her business. Before agreeing she wants help unmasking a suspected mutineer in her crew.

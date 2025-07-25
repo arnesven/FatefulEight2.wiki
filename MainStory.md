@@ -122,3 +122,11 @@ The party is also surprised to see the Witch of the Wood and Everix show up at t
 Everix also teaches the party a spell which can make a person vomit, which may be useful for getting somebody to snap out of mind control caused by a crimson pearl in their stomach.
 
 The party then gets into the castle through the sewers from which they so recently fled. When they get to the dungeons they find the lords top general, marshal and captain chained to a wall. When rescued, these three can tell the party more about Arabella.
+
+_"Her name is Arabella. She was exiled many years ago for practicing necromancy and illicit sorcery. I think Caid was the one who finally exposed her. She must have changed her appearance slightly because nobody recognized her when she returned to the castle some time ago, claiming to be an envoy sent from a powerful lord."_
+
+_"It was only shortly before you yourself came to our castle and helped our lord by rescuing Caid."_
+
+_"By the time the orciah raid started getting out of hand, she was by far our lords favorite advisor. He sought her wisdom often."_
+
+If the party did not previously meet with Xelbi they find his communications device in an "evidence box" in the dungeon. Xelbi was imprisoned by Arabella but managed to escape back to his workshop.

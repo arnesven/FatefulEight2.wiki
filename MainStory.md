@@ -75,3 +75,5 @@ _"Now that you mention it, we had an envoy arrive a few weeks past. She came bea
 _"She was fair, dark, tall. Now that I think about it I think I've seen her several times at the castle since then."_
 
 Damal then dies, and the party vows to avenge him and to track down this strange outlander once they get out of jail.
+
+The party breaks out the dungeons and on their way out they find Everix in one of the cells. She's unconscious and the party decides to carry her with her as they escape the castle through the sewers. Safely outside they manage to wake Everix.

@@ -104,4 +104,8 @@ When the party finally is let in to see Shingen he insists on them bringing him 
 
 When the party presents him with an adequate blade he accepts to form an alliance with them and invites them to a night at a theater. But the show is interrupted by orcish ninjas, which even further underscores the importance of resolving the upheaval which is affecting this part of the world. 
 
+### Jungle Tribe
+TBD
+
 ### Pirates
+To gain the support of the pirates the party must venture to the pirate haven in the western archipelago. The pirate haven has a tavern called 

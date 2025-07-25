@@ -127,6 +127,12 @@ _"Her name is Arabella. She was exiled many years ago for practicing necromancy 
 
 _"It was only shortly before you yourself came to our castle and helped our lord by rescuing Caid."_
 
-_"By the time the orciah raid started getting out of hand, she was by far our lords favorite advisor. He sought her wisdom often."_
+_"By the time the orcidh raid started getting out of hand, she was by far our lords favorite advisor. He sought her wisdom often."_
+
+_"A day or two after you left for the Ancient stronghold something happened to our lord. His mood and manner changed completely. Suddenly he started jailing his most loyal subjects. We were shocked shen we learned wbat had happened to you and we were convinced he was being manipulated by Arabella. But she was no longer anywhere near him."_
+
+_"We thought that perhaps she had left, to return to her own kingdom, but then I saw her in one of the workshops building some strange machine. When we confronted our lord about it, he threw us in here. We've been stuck here for two days."_
+
+Thr party frees the three prisoners and tasks them with treating with the forces of the neighboring kingdoms while they themselves try to locate the lord, Arabella and the mysterious machine she is building. 
 
 If the party did not previously meet with Xelbi they find his communications device in an "evidence box" in the dungeon. Xelbi was imprisoned by Arabella but managed to escape back to his workshop.

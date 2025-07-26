@@ -36,11 +36,22 @@ However, all the magical radiation emitted from the machines have attracted many
 
 Arabella, who was scorned by society and outcast by the lord for practicing sorcery and necromancy can now form her evil plan. She will use her newfound power to fabricate a threat. She will take advantage of the prophecy of the return of the quad and make it appear as if it is being fulfilled. Meanwhile, she will disguise herself and insert herself as a valuable advisor at the lords court and do what the Quad never could. Get the lord to ingest a crimson orb. In this way, she would take over the kingdom and get her revenge.
 
-## Overview
+## Quest Overview
 
 ```
-     Q - Frogman Problem
-     |
+              Q - Frogman Problem
+              |
+             / \
+            /   \
+ Special - Q     Q - Rescue
+Delivery    \   /    Mission
+             \ /
+              |
+              Q - Trouble in
+              |   The Library 
+
+
+     
 ```
 
 ## Act 1 - The Mystery of the Crimson Pearl

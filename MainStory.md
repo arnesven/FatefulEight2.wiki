@@ -39,17 +39,29 @@ Arabella, who was scorned by society and outcast by the lord for practicing sorc
 ## Quest Overview
 
 ```
+              |
               Q - Frogman Problem
              / \
  Special    /   \    Rescue
 Delivery - Q     Q - Mission
-            \   / \
-             \ /
-              &
+          / \   / \
+  Help - Q   \ /   Q - Vampire's
+ Willis       &         Lair
               |
-              Q - Trouble in
-              |   The Library 
-
+              |   Trouble in
+              Q - the Library
+              |   
+              Q - Orc War Camp
+              |
+              Q - Ancient
+              |   Stronghold
+              |
+              Q - Escape the
+             /|\     Dungeon
+ Savage     // \\
+ Vikings - Q |
+           | |
+           +-Q
 
      
 ```

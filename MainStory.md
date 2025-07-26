@@ -40,7 +40,7 @@ Arabella, who was scorned by society and outcast by the lord for practicing sorc
 
 ```
               |
-              Q - Frogman Problem
+              Q - Frogmen Problem
              / \
  Special    /   \    Rescue
 Delivery - Q     Q - Mission
@@ -57,11 +57,14 @@ Delivery - Q     Q - Mission
               |   Stronghold
               |
               Q - Escape the
-             /|\     Dungeon
- Savage     // \\
- Vikings - Q |
-           | |
-           +-Q
+              |     Dungeon
+ Savage       |
+ Vikings /  - Q
+ Avert the
+ Mutiny /
+ A Night at
+ the Theater /
+  TBD         
 
      
 ```

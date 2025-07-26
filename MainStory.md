@@ -40,12 +40,12 @@ Arabella, who was scorned by society and outcast by the lord for practicing sorc
 
 ```
               Q - Frogman Problem
-              |
              / \
-            /   \
- Special - Q     Q - Rescue
-Delivery    \   /    Mission
+ Special    /   \    Rescue
+Delivery - Q     Q - Mission
+            \   / \
              \ /
+              &
               |
               Q - Trouble in
               |   The Library 

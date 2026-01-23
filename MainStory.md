@@ -60,10 +60,10 @@ Delivery - Q     Q - Mission
               |     Dungeon
  Savage       |
  Vikings /  - Q
- Avert the
- Mutiny /
- A Night at
- the Theater /
+ Avert the     \
+ Mutiny /       \
+ A Night at      \
+ the Theater /    Q - Mind Machine
  Seek the Jade
    Crown       
 

@@ -141,7 +141,13 @@ When the party presents him with an adequate blade he accepts to form an allianc
 ### Jungle Tribe
 The Jungle tribe is what remains of a once mighty kingdom, to the south of Ardh. There are three ancient pyramids, each surrounding by ruins of sprawling cities, but the inhabitants of this land has retreated to simpler villages.
 
-At the Jungle village the party meets Prince Jequen, the grandson of the last king of the southern kingdom, King Jaq. After telling their story to Jequen, the party learns that Jequen is simply a commoner and can not claim regency over the kingdom without the Jade Crown.
+At the Jungle village the party meets Prince Jequen, the grandson of the last king of the southern kingdom, King Jaq. After telling their story to Jequen, the party learns that Jequen is simply a commoner and can not claim regency over the kingdom without the Jade Crown. The party decides to attempt to recover the crown, and help Jequen to become the rule of the Southern Kingsom, so that he may in return provide them with support against Count Aldec.
+
+Unfortunately King Jaq hid the crown in one of the pyramids to prevent his son, Jaquar from becoming king. Jequen does not know which pyramid it is actually in and the party must ask around the village to get clues. The pyramids lie deep in the jungle and the party does not want to go to the wrong one, as they are riddled with monsters, traps and each one has a tricky puzzle which must be solved to unlock the pyramids secret.
+
+Furthermore, it could also be the case that Jaquar managed to recover the crown and brought it back to the village, only to then die of disease. In the last case the party will find the Crown inside Jequens house.
+
+Once Jequen is presented with the crown he accepts his fate as ruler and pledges his support.
 
 ### Pirates
 To gain the support of the pirates the party must venture to the pirate haven in the western archipelago. The pirate haven has a special bar called "The Sunken Worlds", where only Pirates may enter. Anybody else is kept out by the bouncer. The bouncer can easily be fooled, and as long as each party member wears at least one pirate item they are let into the bar.

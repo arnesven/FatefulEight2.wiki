@@ -64,7 +64,8 @@ Delivery - Q     Q - Mission
  Mutiny /
  A Night at
  the Theater /
-  TBD         
+ Seek the Jade
+   Crown       
 
      
 ```
@@ -126,19 +127,21 @@ Gaining the support of the remote people depends on the spawn location.
 ### Vikings / Sixth Order
 To gain the support of the Vikings the party must travel to the Viking Village, where they find the Vikings to be very hostile toward them. When the party has calmed the Vikings down a bit they can approach the Chieftain Loki.
 
-Loki claims thay support from his tribe can only be gained if the party proves themselves as "Trus Vikings". Although this is true, Loki (being a big trickster and illusionist) besets them with three fake tasks, which are pretty much impossible to succeed in. However, as long as the party performs decently and doesn't give up he finally reveals the true test, which is to participate in a viking raid on the Sixth Order monastery on the Isle of Faith. If the party joins Loki in his raid he then pledges his loyalty afterwards. 
+Loki claims thay support from his tribe can only be gained if the party proves themselves as "True Vikings". Although this is true, Loki (being a big trickster and illusionist) besets them with three fake tasks, which are pretty much impossible to succeed in. However, as long as the party performs decently and doesn't give up he finally reveals the true test, which is to participate in a viking raid on the Sixth Order monastery on the Isle of Faith. If the party joins Loki in his raid he then pledges his loyalty afterwards. 
 
 Alternatively the party can travel to the Isle of Faith and warn the monks about the upcoming raid. In this case the party must gather enough equipment to arm the monks, and then train them to prepare them for the coming battle. After defending the monastery against the marauding Vikings the Sixth Order monks promises their support against the renegade kingdom.
 
 ### Honorable Warriors
-To gain the support of the Honorable Warriors, a clan with an ancient Warrior culture, residing far to the east, the party must travel their. The people there are rather suspicious of outsiders, and their leader Shingen, won't even grant them an audience. The party instead talks to Miko the elder who tells them to gain the people's trust by performing tasks around town.
+To gain the support of the Honorable Warriors, a clan with an ancient Warrior culture, residing far to the east, the party must travel there. The people there are rather suspicious of outsiders, and their leader Shingen, won't even grant them an audience. The party instead talks to Miko the elder who tells them to gain the people's trust by performing tasks around town.
 
 When the party finally is let in to see Shingen he insists on them bringing him a gift, a sword, to seal the deal - that being their custom. Shingen won't be pleased with any old blade however, it must be from a special sword smith in the mountains and be exactly the kind he likes, otherwise he rejects it.
 
 When the party presents him with an adequate blade he accepts to form an alliance with them and invites them to a night at a theater. But the show is interrupted by orcish ninjas, which even further underscores the importance of resolving the upheaval which is affecting this part of the world. 
 
 ### Jungle Tribe
-TBD
+The Jungle tribe is what remains of a once mighty kingdom, to the south of Ardh. There are three ancient pyramids, each surrounding by ruins of sprawling cities, but the inhabitants of this land has retreated to simpler villages.
+
+At the Jungle village the party meets Prince Jequen, the grandson of the last king of the southern kingdom, King Jaq. After telling their story to Jequen, the party learns that Jequen is simply a commoner and can not claim regency over the kingdom without the Jade Crown.
 
 ### Pirates
 To gain the support of the pirates the party must venture to the pirate haven in the western archipelago. The pirate haven has a special bar called "The Sunken Worlds", where only Pirates may enter. Anybody else is kept out by the bouncer. The bouncer can easily be fooled, and as long as each party member wears at least one pirate item they are let into the bar.

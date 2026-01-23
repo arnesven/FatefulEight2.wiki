@@ -157,7 +157,7 @@ Inside the bar the party meets with a notorious pirate captain called Captain Bl
 With a little investigation and clever deduction the party roots out the mutineer and Blackbone pledges her fealty to the party against the lord.
 
 ### Assault on the Castle
-The party then travels to the rendezvous point where the two neighboring kingdoms have sent their expedition forces. Chieftain Loki/Shingen/TBD/Blackbone also shows up and promises to harass the kingdom from the North/East/South/West.
+The party then travels to the rendezvous point where the two neighboring kingdoms have sent their expedition forces. Chieftain Loki/Shingen/Jequen/Blackbone also shows up and promises to harass the kingdom from the North/East/South/West.
 
 The party is also surprised to see the Witch of the Wood and Everix show up at the rendezvous just as the party is about to lead the assault. They convince the party to attempt to covertly enter the castle while the rest of the troops assail it so to possibly catch the lord and the mysterious advisor off guard. 
 

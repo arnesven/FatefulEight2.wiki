@@ -200,3 +200,23 @@ Arabella drops the pearl into the machine, but the party stops it by Shooting an
 They start banging away at the machine which starts rattling noisily and emitting strange beams of light. When Arabella reappears ready to drop another pearl in a part of the machine explodes and hurls her across the room. The machine then starts shining with a blinding light and engulfs the party in a strange haze of shimmering hues which dazzle then until they pass out.
 
 ## Act 3 - Into the Past
+The Party is thrown back in time a few thousand years, by chance or by the workings of the Quads strange magic, to the time where the Quad has seized power. At first, the party members do not even realized they've trevelled through time, but it becomes clear enough as soon as they start talking to the denizens of this ancient realm. A realm called Recca.
+
+It is a time of misery and darkness. The Quad rule the land of Recca with an iron fist. Any subjects who so not relent to their vicious authority are sent into the Quads deep mines. The party is advises not to visit the capital city, where the Quads goons are everywhere, but instead visit the other cities which are deemed safer. There are also rumors about a 'resistance'. An underground following tasks with bringing the Quads despotic reign to an end.
+
+The party also learns that Arabella has also been transported to this time, and is actively seeking the Quad. A link-up between the legendary Quad and Arabella (one of the most powerful magic users of the present) would be devastating to the chances of the resistance. 
+
+Regardless of what those events, how will the party find their way back to their own time? The Quad's magic brought them here, maybe it can take them back?
+
+### City A (Active Struggle)
+In Ancient City A, the party will find an active struggle between the Quads forces and the fighters of the resistance. After a bit of networking, the party is introduced to a trio of resistance agents Kendry, Masha and Vironette. They explain that the resistance is backed by many and the have agents all over the realm working on a "secret weapon". However, the three of them have had a hard time finishing their task, securing this city for the resistance. The Quad is sending reinforcements, and without help it looks like their rebellion will be stomped out. If the party would help them, then perhaps they could be trusted enough to be let in on the grand plan of their leader, who they refuse to mention by name.
+
+Quest: Fighting in the Streets
+
+After finishing the quest, Kendra reveals that the leader of the resistance is Huz Al'Zhan, a venerable Half-Orc scholar who lives in City B. The party should meet with him to learn more about the resistances plan to overthrow the Quad.
+
+### City B (Base of the Resistance)
+The governor of City B (a minion of the quad) is barely in control of city B. When the party arrives the governor has barricades himself in the town hall and the few remaining Quad goons are patrolling the perimeter and a few adjoining quarters. As long as the party does not go near city hall they are free to roam and explore. After a bit of digging they finally are introduced to somebody who claims to be in contact with the Resistance leadership.
+
+### City C (the Capital of Recca)
+The Capital of Recca is not as busy as one would expect. The streets are mostly empty by day, and a strict curfew is enacted by night. The Quad's goons patrol the streets constantly. The party can get in contact with a liason for the resistance, but she explains that the resistance has been de-facto been driven out. Only she and a courier remains to for reconnaissance. She urges the party to visit City B, where the resistance is much stronger.

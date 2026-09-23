@@ -218,6 +218,12 @@ After finishing the quest, Kendra reveals that the leader of the resistance is H
 ### City B (Base of the Resistance)
 The governor of City B (a minion of the quad) is barely in control of city B. When the party arrives the governor has barricades himself in the town hall and the few remaining Quad goons are patrolling the perimeter and a few adjoining quarters. As long as the party does not go near city hall they are free to roam and explore. After a bit of digging they finally are introduced to somebody who claims to be in contact with the Resistance leadership.
 
+This person, called "Zork", introduces himself as the right hand of the leader of the Resistance. He gives the party a task to prove their loyalty and willing to help the Resistance, the must break into City Hall and capture the Governor. It's very important he is taken alive as he has valuable insight into the dealings of the Quad.
+
+Quest: Capture the Governor
+
+After completing the quest it is revealed that "Zork" is actually Huz Al'Zhan himself, the mastermind of the resistance. He listens and is amazed by the party's story and is convinced that the arrival of the party is a sign, that the time to execute the grand plan has come. He explains the plan: to find, and use of the Eight Bands of Destiny (see below).
+
 ### City C (the Capital of Recca)
 The Capital of Recca is not as busy as one would expect. The streets are mostly empty by day, and a strict curfew is enacted by night. The Quad's goons patrol the streets constantly. The party can get in contact with a liason for the resistance, but she explains that the resistance has been de-facto been driven out. Only a spy in the Quad's palace, a courier and herself  remains in the city to gather intelligence. She urges the party to visit City B, where the resistance is much stronger.
 

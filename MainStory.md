@@ -219,4 +219,10 @@ After finishing the quest, Kendra reveals that the leader of the resistance is H
 The governor of City B (a minion of the quad) is barely in control of city B. When the party arrives the governor has barricades himself in the town hall and the few remaining Quad goons are patrolling the perimeter and a few adjoining quarters. As long as the party does not go near city hall they are free to roam and explore. After a bit of digging they finally are introduced to somebody who claims to be in contact with the Resistance leadership.
 
 ### City C (the Capital of Recca)
-The Capital of Recca is not as busy as one would expect. The streets are mostly empty by day, and a strict curfew is enacted by night. The Quad's goons patrol the streets constantly. The party can get in contact with a liason for the resistance, but she explains that the resistance has been de-facto been driven out. Only she and a courier remains to for reconnaissance. She urges the party to visit City B, where the resistance is much stronger.
+The Capital of Recca is not as busy as one would expect. The streets are mostly empty by day, and a strict curfew is enacted by night. The Quad's goons patrol the streets constantly. The party can get in contact with a liason for the resistance, but she explains that the resistance has been de-facto been driven out. Only a spy in the Quad's palace, a courier and herself  remains in the city to gather intelligence. She urges the party to visit City B, where the resistance is much stronger.
+
+She also tells the party that another stranger showed up not too long ago and tried to get into the Quad's palace. After being denied and audience, and beating up several of the goons, she was finally arrested. She's apparently being interrogated in the dungeons below the castle.
+
+Optional Quest: Get Arabella Out
+
+If the party completes this quest, Arabella doesn't become a dark Luitennant of the Quad. She may be recruited if the party can manage to petsuade her to do so (and there is room in the party). If not, she returns in the final confrontation with the Quad to exact her revenge upon them, which ultimately claims her life.
